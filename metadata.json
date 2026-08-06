@@ -1,0 +1,6 @@
+{
+  "name": "Diabetes Risk Agent",
+  "description": "An advanced clinical AI diagnostic support tool evaluating patient metabolic risk indicators for type-2 diabetes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
